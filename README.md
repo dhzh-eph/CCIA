@@ -12,5 +12,6 @@ First, designing for the passive component parameters is obtained as such
 <img width="1254" height="922" alt="image" src="https://github.com/user-attachments/assets/d42629da-5d50-4faa-bb41-bed1f1e5f15a" />
 
 Next, for the op-amp design, sizing was set as
-<img width="1197" height="1188" alt="image" src="https://github.com/user-attachments/assets/4990bed8-596d-427b-8ade-0b70163bf39f" />
+<img width="1197" height="1188" alt="image" src="https://github.com/user-attachments/assets/75f47a59-5a1b-43ed-83f7-59d72d4fcf9f" />
+
 
